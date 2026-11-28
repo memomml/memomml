@@ -95,11 +95,11 @@ currently_learning: Distributed Systems, Cloud Native, & AI Agents
   <a href="https://github.com/memomml/quant-trade-engine">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=quant-trade-engine&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="quant-trade-engine" />
   </a>
-  <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=xauusd-scalping-ea&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="xauusd-scalping-ea" />
-  </a>
   <a href="https://github.com/memomml/tv-smc-structure-pro">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=tv-smc-structure-pro&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="tv-smc-structure-pro" />
+  </a>
+  <a href="https://github.com/memomml/cyber-dev-dashboard">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=cyber-dev-dashboard&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="cyber-dev-dashboard" />
   </a>
   <a href="https://github.com/memomml/py-devtools-cli">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=py-devtools-cli&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="py-devtools-cli" />
