@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/CDTI-Computer_Engineering-00f5d4?style=for-the-badge&logo=github&logoColor=0D1117" alt="CDTI" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/memomml/memomml/output/live-badges.svg?v=f2-s30-p41-r15-c154-i6-v2" alt="Live Followers, Stars, and Public Repos" />
+  <img src="https://raw.githubusercontent.com/memomml/memomml/output/live-badges.svg?v=f1-s29-p41-r15-c161-i6-v2" alt="Live Followers, Stars, and Public Repos" />
 </p>
 
 </div>
@@ -39,15 +39,15 @@ focus_areas:
 
 <div align="center">
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-scalper.svg?v=f2-s30-p41-r15-c154-i6-v2" alt="xauusd-scalping-ea" />
+    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-scalper.svg?v=f1-s29-p41-r15-c161-i6-v2" alt="xauusd-scalping-ea" />
   </a>
   <br/><br/>
   <a href="https://github.com/memomml/quant-trade-engine">
-    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-quant.svg?v=f2-s30-p41-r15-c154-i6-v2" alt="quant-trade-engine" />
+    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-quant.svg?v=f1-s29-p41-r15-c161-i6-v2" alt="quant-trade-engine" />
   </a>
   <br/><br/>
   <a href="https://github.com/memomml/tv-smc-structure-pro">
-    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-tv.svg?v=f2-s30-p41-r15-c154-i6-v2" alt="tv-smc-structure-pro" />
+    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-tv.svg?v=f1-s29-p41-r15-c161-i6-v2" alt="tv-smc-structure-pro" />
   </a>
 </div>
 
@@ -88,9 +88,9 @@ focus_areas:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f2-s30-p41-r15-c154-i6-v2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake.svg?v=f2-s30-p41-r15-c154-i6-v2" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f2-s30-p41-r15-c154-i6-v2" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f1-s29-p41-r15-c161-i6-v2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake.svg?v=f1-s29-p41-r15-c161-i6-v2" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f1-s29-p41-r15-c161-i6-v2" />
   </picture>
 </div>
 
@@ -99,8 +99,8 @@ focus_areas:
 ### `>_ github_analytics`
 
 <div align="center">
-  <img height="185" src="https://raw.githubusercontent.com/memomml/memomml/output/live-stats.svg?v=f2-s30-p41-r15-c154-i6-v2" alt="Live GitHub Stats" />
-  <img height="185" src="https://raw.githubusercontent.com/memomml/memomml/output/live-langs.svg?v=f2-s30-p41-r15-c154-i6-v2" alt="Most Used Languages" />
+  <img height="185" src="https://raw.githubusercontent.com/memomml/memomml/output/live-stats.svg?v=f1-s29-p41-r15-c161-i6-v2" alt="Live GitHub Stats" />
+  <img height="185" src="https://raw.githubusercontent.com/memomml/memomml/output/live-langs.svg?v=f1-s29-p41-r15-c161-i6-v2" alt="Most Used Languages" />
 </div>
 
 <br/>
