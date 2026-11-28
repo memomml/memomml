@@ -88,9 +88,9 @@ focus_areas:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f2-s30-p41-r15-c154-i6-v2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake.svg?v=f2-s30-p41-r15-c154-i6-v2" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f2-s30-p41-r15-c154-i6-v2" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f2-s30-p41-r15-c162-i6-v2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake.svg?v=f2-s30-p41-r15-c162-i6-v2" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/memomml/memomml/output/github-contribution-grid-snake-dark.svg?v=f2-s30-p41-r15-c162-i6-v2" />
   </picture>
 </div>
 
