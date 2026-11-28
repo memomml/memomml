@@ -115,28 +115,28 @@ focus_areas:
 
 <div align="center">
   <a href="https://github.com/memomml/quant-trade-engine">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=quant-trade-engine&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="quant-trade-engine" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-quant" alt="quant-trade-engine" />
   </a>
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=xauusd-scalping-ea&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="xauusd-scalping-ea" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-scalper" alt="xauusd-scalping-ea" />
   </a>
   <a href="https://github.com/memomml/tv-smc-structure-pro">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=tv-smc-structure-pro&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="tv-smc-structure-pro" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-tv" alt="tv-smc-structure-pro" />
   </a>
   <a href="https://github.com/memomml/py-devtools-cli">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=py-devtools-cli&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="py-devtools-cli" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-pycli" alt="py-devtools-cli" />
   </a>
   <a href="https://github.com/memomml/neural-vision-lab">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=neural-vision-lab&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="neural-vision-lab" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-neural" alt="neural-vision-lab" />
   </a>
   <a href="https://github.com/memomml/fastapi-task-hub">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=fastapi-task-hub&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="fastapi-task-hub" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-fastapi" alt="fastapi-task-hub" />
   </a>
   <a href="https://github.com/memomml/ts-rate-limiter">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=ts-rate-limiter&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="ts-rate-limiter" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-tsrate" alt="ts-rate-limiter" />
   </a>
   <a href="https://github.com/memomml/java-algo-engine">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=java-algo-engine&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="java-algo-engine" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-java" alt="java-algo-engine" />
   </a>
 </div>
 
