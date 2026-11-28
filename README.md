@@ -51,10 +51,13 @@ currently_learning: Distributed Systems, Cloud Native, & AI Agents
 
 ---
 
-### `>_ github_trophies`
+### `>_ highlights_&_badges`
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=memomml&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/GitHub-Pull_Shark-00F5D4?style=for-the-badge&logo=github&logoColor=0D1117" alt="Pull Shark" />
+  <img src="https://img.shields.io/badge/GitHub-YOLO-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
+  <img src="https://img.shields.io/badge/GitHub-Quickdraw-00BBF9?style=for-the-badge&logo=github&logoColor=0D1117" alt="Quickdraw" />
+  <img src="https://img.shields.io/badge/XAUUSD_Bot-61.11%25_WR_%7C_1%3A1.53_RR-27C93F?style=for-the-badge" alt="XAUUSD Bot" />
 </div>
 
 ---
@@ -82,12 +85,6 @@ currently_learning: Distributed Systems, Cloud Native, & AI Agents
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=memomml&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7B2CBF&currStreakLabel=00F5D4" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=memomml&theme=tokyo-night&bg_color=0D1117&color=00F5D4&line=7B2CBF&point=00F5D4&area=true&hide_border=true" alt="Activity Graph" />
 </div>
 
 ---
