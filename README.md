@@ -93,7 +93,8 @@ currently_learning: Distributed Systems, Cloud Native, & AI Agents
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[quant-trade-engine](https://github.com/memomml/quant-trade-engine)** | `Python` `Quant` `Algo Trading` | Technical indicators (SMA, EMA, RSI) & strategy backtester |
+| **[quant-trade-engine](https://github.com/memomml/quant-trade-engine)** | `Python` `MQL5` `Algo Trading` | MT5 EA (`TrendMomentumEA.mq5`) & 5Y XAUUSD backtester (`66.67%` WR, `2.97%` DD) |
+| **[tv-smc-structure-pro](https://github.com/memomml/tv-smc-structure-pro)** | `Pine Script v5` `TradingView` | SMC indicator: MTF Trend Table, Trendlines, CHoCH/BoS & DZ/SZ zones |
 | **[py-devtools-cli](https://github.com/memomml/py-devtools-cli)** | `Python` `CLI` `Pytest` | Developer productivity CLI toolkit (JSON/JWT/LOC/Hash utilities) |
 | **[neural-vision-lab](https://github.com/memomml/neural-vision-lab)** | `Python` `ML` `Data Science` | Modular ML evaluation, metrics & feature-engineering pipeline |
 | **[fastapi-task-hub](https://github.com/memomml/fastapi-task-hub)** | `Python` `FastAPI` `Pytest` | Task & Project Management backend with strict validation & CI |
