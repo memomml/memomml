@@ -9,7 +9,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=memomml&label=PROFILE+VIEWS&color=00f5d4&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/memomml?label=FOLLOWERS&color=7b2cbf&style=for-the-badge" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/memomml?label=FOLLOWERS&color=7b2cbf&style=for-the-badge&cacheSeconds=300" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/memomml?label=STARS&color=ffd166&style=for-the-badge&cacheSeconds=300" alt="Stars" />
   <img src="https://img.shields.io/badge/CDTI-Computer_Engineering-00f5d4?style=for-the-badge&logo=github&logoColor=0D1117" alt="CDTI" />
 </p>
 
@@ -89,8 +90,8 @@ focus_areas:
 ### `>_ github_analytics`
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=memomml&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=memomml&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=memomml&show_icons=true&include_all_commits=true&cache_seconds=1800&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=memomml&layout=compact&cache_seconds=1800&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" alt="Top Languages" />
 </div>
 
 <br/>
