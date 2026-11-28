@@ -59,12 +59,12 @@ focus_areas:
 
 #### Languages & Frameworks
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,ts,js,html,css,react,nextjs,fastapi,spring,nodejs&theme=dark" alt="Languages and Frameworks" />
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,react,fastapi,nodejs&theme=dark" alt="Languages and Frameworks" />
 </p>
 
-#### Quant, AI / Data Science & DevOps Tools
+#### Data & Dev Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,postgres,mysql,docker,git,github,githubactions,linux,vscode,idea&theme=dark" alt="AI and Tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode&theme=dark" alt="Data and Dev Tools" />
 </p>
 
 </div>
