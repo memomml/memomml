@@ -21,17 +21,9 @@
 
 ### `>_ whoami`
 
-```yaml
-name: Memo Fx (@memomml)
-status: Computer Engineering Student @ CDTI 🎓
-location: Thailand 🇹🇭
-languages: [Python, MQL5, Pine Script v5, Java, TypeScript, SQL]
-focus_areas:
-  - Quantitative Finance, SMC/ICT Orderflow & MetaTrader 5 EAs (MQL5 OOP)
-  - TradingView Multi-Timeframe Indicators & Strategy Backtesters (Pine v5)
-  - Backend & API Engineering (FastAPI, Spring, Node.js)
-  - AI / Machine Learning & Distributed System Design
-```
+<div align="center">
+  <img width="100%" src="https://memomml-live-svg.vercel.app/svg/live-whoami" alt="whoami terminal" />
+</div>
 
 ---
 
