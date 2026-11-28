@@ -9,9 +9,10 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=memomml&label=PROFILE+VIEWS&color=00f5d4&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/memomml?label=FOLLOWERS&color=7b2cbf&style=for-the-badge&cacheSeconds=300" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/memomml?label=STARS&color=ffd166&style=for-the-badge&cacheSeconds=300" alt="Stars" />
   <img src="https://img.shields.io/badge/CDTI-Computer_Engineering-00f5d4?style=for-the-badge&logo=github&logoColor=0D1117" alt="CDTI" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/memomml/memomml/output/live-badges.svg" alt="Live Followers, Stars, and Public Repos" />
 </p>
 
 </div>
@@ -36,11 +37,19 @@ focus_areas:
 
 ### `>_ quant_&_trading_flagships`
 
-| System | Engine / Language | Key Architecture & Verified Backtest Highlights |
-| :--- | :--- | :--- |
-| **[xauusd-scalping-ea](https://github.com/memomml/xauusd-scalping-ea)** | `MQL5 OOP` `2,626 LOC` | 7-Class QuantSMC v4.0: `61.00%` WR, `1.736` PF, `3.33%` DD on TradingView `OANDA:XAUUSD` `15m` (100 trades) |
-| **[quant-trade-engine](https://github.com/memomml/quant-trade-engine)** | `Python` `MQL5` `Pytest` | 5-Year `XAUUSD` D1 (`66.67%` WR, `3.60` PF, `2.97%` Max DD), `5%–50%` DD Sweep, & Multi-Regime (`M5`/`M15`/`H1`/`D1`) Suite |
-| **[tv-smc-structure-pro](https://github.com/memomml/tv-smc-structure-pro)** | `Pine Script v5` | MTF Trend Table (`M15`–`W1`), Auto Swing Trendlines, `CHoCH`/`BoS`, `DZ`/`SZ` Zones & 3-Tier Strategy Tester |
+<div align="center">
+  <a href="https://github.com/memomml/xauusd-scalping-ea">
+    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-scalper.svg" alt="xauusd-scalping-ea" />
+  </a>
+  <br/><br/>
+  <a href="https://github.com/memomml/quant-trade-engine">
+    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-quant.svg" alt="quant-trade-engine" />
+  </a>
+  <br/><br/>
+  <a href="https://github.com/memomml/tv-smc-structure-pro">
+    <img width="100%" src="https://raw.githubusercontent.com/memomml/memomml/output/flagship-tv.svg" alt="tv-smc-structure-pro" />
+  </a>
+</div>
 
 ---
 
@@ -90,8 +99,8 @@ focus_areas:
 ### `>_ github_analytics`
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=memomml&show_icons=true&include_all_commits=true&cache_seconds=1800&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=memomml&layout=compact&cache_seconds=1800&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" alt="Top Languages" />
+  <img height="185" src="https://raw.githubusercontent.com/memomml/memomml/output/live-stats.svg" alt="Live GitHub Stats" />
+  <img height="185" src="https://raw.githubusercontent.com/memomml/memomml/output/live-langs.svg" alt="Most Used Languages" />
 </div>
 
 <br/>
