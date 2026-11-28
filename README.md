@@ -106,7 +106,7 @@ focus_areas:
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=memomml&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7B2CBF&currStreakLabel=00F5D4" alt="GitHub Streak" />
+  <img src="https://memomml-live-svg.vercel.app/svg/live-streak" alt="GitHub Streak" />
 </div>
 
 ---
