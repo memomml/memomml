@@ -91,17 +91,32 @@ currently_learning: Distributed Systems, Cloud Native, & AI Agents
 
 ### `>_ featured_projects`
 
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| **[quant-trade-engine](https://github.com/memomml/quant-trade-engine)** | `Python` `MQL5` `Algo Trading` | MT5 EA (`TrendMomentumEA.mq5`) & 5Y XAUUSD backtester (`66.67%` WR, `2.97%` DD) |
-| **[tv-smc-structure-pro](https://github.com/memomml/tv-smc-structure-pro)** | `Pine Script v5` `TradingView` | SMC indicator: MTF Trend Table, Trendlines, CHoCH/BoS & DZ/SZ zones |
-| **[py-devtools-cli](https://github.com/memomml/py-devtools-cli)** | `Python` `CLI` `Pytest` | Developer productivity CLI toolkit (JSON/JWT/LOC/Hash utilities) |
-| **[neural-vision-lab](https://github.com/memomml/neural-vision-lab)** | `Python` `ML` `Data Science` | Modular ML evaluation, metrics & feature-engineering pipeline |
-| **[fastapi-task-hub](https://github.com/memomml/fastapi-task-hub)** | `Python` `FastAPI` `Pytest` | Task & Project Management backend with strict validation & CI |
-| **[ts-rate-limiter](https://github.com/memomml/ts-rate-limiter)** | `TypeScript` `Node.js` | Zero-dependency Token Bucket rate limiter with strict types |
-| **[cyber-dev-dashboard](https://github.com/memomml/cyber-dev-dashboard)** | `HTML` `CSS` `JavaScript` | Dark Cyber interactive terminal portfolio & live GitHub stats UI |
-| **[java-algo-engine](https://github.com/memomml/java-algo-engine)** | `Java` `Maven` `JUnit 5` | High-performance algorithms & data structures engine (LRU Cache) |
-| **[system-design-patterns](https://github.com/memomml/system-design-patterns)** | `Python` `Architecture` | Resilient system design patterns (Circuit Breaker & state machine) |
+<div align="center">
+  <a href="https://github.com/memomml/quant-trade-engine">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=quant-trade-engine&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="quant-trade-engine" />
+  </a>
+  <a href="https://github.com/memomml/tv-smc-structure-pro">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=tv-smc-structure-pro&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="tv-smc-structure-pro" />
+  </a>
+  <a href="https://github.com/memomml/py-devtools-cli">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=py-devtools-cli&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="py-devtools-cli" />
+  </a>
+  <a href="https://github.com/memomml/neural-vision-lab">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=neural-vision-lab&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="neural-vision-lab" />
+  </a>
+  <a href="https://github.com/memomml/fastapi-task-hub">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=fastapi-task-hub&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="fastapi-task-hub" />
+  </a>
+  <a href="https://github.com/memomml/ts-rate-limiter">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=ts-rate-limiter&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="ts-rate-limiter" />
+  </a>
+  <a href="https://github.com/memomml/java-algo-engine">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=java-algo-engine&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="java-algo-engine" />
+  </a>
+  <a href="https://github.com/memomml/cyber-dev-dashboard">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=memomml&repo=cyber-dev-dashboard&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9" alt="cyber-dev-dashboard" />
+  </a>
+</div>
 
 ---
 
