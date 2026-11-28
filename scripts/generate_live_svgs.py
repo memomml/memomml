@@ -652,6 +652,21 @@ def main() -> None:
     )
     print(f"Generated animated HUD SVGs: Stars={total_stars} Followers={followers} Commits={total_commits} PRs={total_prs} Grade={grade} (Top {top_pct}%)")
 
+    # Update cache-busting query token (?v=...) in README.md ONLY when live metrics change
+    state_tag = f"f{followers}-s{total_stars}-p{total_prs}-r{public_repos}-c{total_commits}-i{total_issues}-v2"
+    readme_path = Path("README.md")
+    if readme_path.exists():
+        import re
+        old_txt = readme_path.read_text(encoding="utf-8")
+        new_txt = re.sub(
+            r"(https://raw\.githubusercontent\.com/[^/]+/[^/]+/output/[a-z0-9\-]+\.svg)(?:\?v=[A-Za-z0-9_\-\.]+)?",
+            rf"\1?v={state_tag}",
+            old_txt,
+        )
+        if new_txt != old_txt:
+            readme_path.write_text(new_txt, encoding="utf-8")
+            print(f"Updated README.md cache-buster to ?v={state_tag}")
+
 
 if __name__ == "__main__":
     main()

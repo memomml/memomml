@@ -49,6 +49,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Commit cache-busted README.md if metrics changed
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: bust SVG cache for updated live telemetry [skip ci]"
+            git push origin HEAD:main
+          fi
+
       - name: Purge GitHub Camo Image Cache on Profile Page
         run: |
           sleep 3
