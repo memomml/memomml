@@ -2,7 +2,7 @@
 
 <!-- Animated Cyber Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=110&lines=Hi+there%2C+I'm+Memo+Fx+%F0%9F%91%BE;Computer+Engineering+Student+%40+CDTI+%F0%9F%8E%93;Python+%E2%80%A2+Java+%E2%80%A2+TypeScript+%E2%80%A2+AI%2FML+%E2%80%A2+Algo+Trading" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=125&lines=Hi+there%2C+I'm+Memo+Fx+%F0%9F%91%BE;Computer+Engineering+Student+%40+CDTI+%F0%9F%8E%93;Python+%E2%80%A2+Java+%E2%80%A2+TypeScript+%E2%80%A2+AI%2FML;Quant+%26+Algorithmic+Trading+Bot+Dev+%F0%9F%93%88" alt="Typing SVG" />
 </a>
 
 <p align="center">
