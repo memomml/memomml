@@ -39,33 +39,48 @@ def gh_get(path_or_url: str, accept: str = "application/vnd.github+json") -> dic
         return json.loads(resp.read().decode("utf-8"))
 
 
-def compute_dev_score(commits: int, prs: int, issues: int, repos: int, stars: int, followers: int) -> tuple[str, float]:
+def compute_standard_rank(
+    commits: int,
+    prs: int,
+    issues: int,
+    reviews: int,
+    stars: int,
+    followers: int,
+) -> tuple[str, float, float]:
     """
-    Engineering-first activity score (0..100) based on real GitHub output:
-    - Commits (target 150+): 30 pts
-    - Merged PRs (target 35+): 30 pts
-    - Active Public Repos (target 12+): 15 pts
-    - Stars Earned (target 25+): 15 pts
-    - Issues & Followers: 10 pts
+    Exact 1:1 rank formula from anuraghazra/github-readme-stats (src/calculateRank.js):
+    - exponential_cdf(x) = 1 - 2^(-x) for commits/250 (w=2), prs/50 (w=3), issues/25 (w=1), reviews/2 (w=1)
+    - log_normal_cdf(x)  = x / (1 + x) for stars/50 (w=4), followers/10 (w=1)
+    Returns (grade, ring_progress_pct, top_percentile).
     """
-    s_commits = 30.0 * (1.0 - math.exp(-commits / 60.0))
-    s_prs = 30.0 * (1.0 - math.exp(-prs / 15.0))
-    s_repos = 15.0 * (1.0 - math.exp(-repos / 6.0))
-    s_stars = 15.0 * (1.0 - math.exp(-stars / 15.0))
-    s_other = 10.0 * (1.0 - math.exp(-(issues + followers * 2) / 4.0))
-    score = min(99.5, s_commits + s_prs + s_repos + s_stars + s_other)
+    exp_cdf = lambda x: 1.0 - (2.0 ** (-x))
+    log_cdf = lambda x: x / (1.0 + x)
 
-    if score >= 90.0:
-        grade = "S"
-    elif score >= 82.0:
-        grade = "A+"
-    elif score >= 74.0:
-        grade = "A"
-    elif score >= 65.0:
-        grade = "B+"
-    else:
-        grade = "B"
-    return grade, round(score, 1)
+    weighted_sum = (
+        2.0 * exp_cdf(commits / 250.0)
+        + 3.0 * exp_cdf(prs / 50.0)
+        + 1.0 * exp_cdf(issues / 25.0)
+        + 1.0 * exp_cdf(reviews / 2.0)
+        + 4.0 * log_cdf(stars / 50.0)
+        + 1.0 * log_cdf(followers / 10.0)
+    )
+    rank = 1.0 - (weighted_sum / 12.0)
+    top_pct = round(rank * 100.0, 1)
+    ring_pct = round((1.0 - rank) * 100.0, 1)
+
+    thresholds = [
+        (1.0, "S"),
+        (12.5, "A+"),
+        (25.0, "A"),
+        (37.5, "A-"),
+        (50.0, "B+"),
+        (62.5, "B"),
+        (75.0, "B-"),
+        (87.5, "C+"),
+        (100.0, "C"),
+    ]
+    grade = next((g for t, g in thresholds if (rank * 100.0) <= t), "C")
+    return grade, ring_pct, top_pct
 
 
 def render_stats_svg(
@@ -77,16 +92,17 @@ def render_stats_svg(
     issues: int,
     repos: int,
     grade: str,
-    score_pct: float,
+    ring_pct: float,
+    top_pct: float,
     updated_utc: str,
 ) -> str:
     radius = 40
     circumference = 2.0 * math.pi * radius
-    dash_offset = circumference * (1.0 - score_pct / 100.0)
+    dash_offset = circumference * (1.0 - ring_pct / 100.0)
     safe_name = html.escape(display_name)
     return f"""<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#0D1117" stroke="#1F2937"/>
-  <text x="25" y="34" fill="#00F5D4" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="700">{safe_name}'s Live GitHub Stats</text>
+  <text x="25" y="34" fill="#00F5D4" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="700">{safe_name}'s GitHub Stats</text>
   <circle cx="468" cy="28" r="4" fill="#27C93F"/>
   <text x="415" y="32" fill="#8B949E" font-family="Consolas, monospace" font-size="10">LIVE</text>
 
@@ -104,7 +120,7 @@ def render_stats_svg(
     <text x="235" y="116" fill="#00F5D4" font-family="Consolas, monospace">{commits}</text>
 
     <text x="25" y="141" fill="#8B949E">⑂</text>
-    <text x="46" y="141">Merged Pull Requests:</text>
+    <text x="46" y="141">Total PRs:</text>
     <text x="235" y="141" fill="#00F5D4" font-family="Consolas, monospace">{prs}</text>
 
     <text x="25" y="166" fill="#8B949E">▣</text>
@@ -117,11 +133,11 @@ def render_stats_svg(
     <circle cx="0" cy="0" r="{radius}" stroke="#00F5D4" stroke-width="7" fill="none"
             stroke-dasharray="{circumference:.2f}" stroke-dashoffset="{dash_offset:.2f}"
             stroke-linecap="round" transform="rotate(-90)"/>
-    <text x="0" y="9" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800">{grade}</text>
-    <text x="0" y="58" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="10">DEV SCORE {score_pct}%</text>
+    <text x="0" y="9" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="26" font-weight="800">{grade}</text>
+    <text x="0" y="58" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="10">TOP {top_pct}%</text>
   </g>
 
-  <text x="25" y="186" fill="#484F58" font-family="Consolas, monospace" font-size="9.5">Synced: {updated_utc} UTC | Issues: {issues}</text>
+  <text x="25" y="186" fill="#484F58" font-family="Consolas, monospace" font-size="9.5">Standard Rank Formula • Synced {updated_utc} UTC | Issues: {issues}</text>
 </svg>
 """
 
@@ -275,17 +291,20 @@ def main() -> None:
         except Exception:
             pass
 
-    q_prs = urllib.parse.quote(f"is:pr is:merged author:{USERNAME}")
-    merged_prs = int(gh_get(f"/search/issues?q={q_prs}").get("total_count", 0))
+    q_prs = urllib.parse.quote(f"is:pr author:{USERNAME}")
+    total_prs = int(gh_get(f"/search/issues?q={q_prs}").get("total_count", 0))
 
     q_iss = urllib.parse.quote(f"is:issue author:{USERNAME}")
     total_issues = int(gh_get(f"/search/issues?q={q_iss}").get("total_count", 0))
 
-    grade, score_pct = compute_dev_score(
+    q_rev = urllib.parse.quote(f"is:pr reviewed-by:{USERNAME} -author:{USERNAME}")
+    total_reviews = int(gh_get(f"/search/issues?q={q_rev}").get("total_count", 0))
+
+    grade, ring_pct, top_pct = compute_standard_rank(
         commits=total_commits,
-        prs=merged_prs,
+        prs=total_prs,
         issues=total_issues,
-        repos=public_repos,
+        reviews=total_reviews,
         stars=total_stars,
         followers=followers,
     )
@@ -300,15 +319,17 @@ def main() -> None:
             stars=total_stars,
             followers=followers,
             commits=total_commits,
-            prs=merged_prs,
+            prs=total_prs,
             issues=total_issues,
             repos=public_repos,
             grade=grade,
-            score_pct=score_pct,
+            ring_pct=ring_pct,
+            top_pct=top_pct,
             updated_utc=now_str,
         ),
         encoding="utf-8",
     )
+    print(f"Generated standard rank SVGs: Stars={total_stars} Followers={followers} Commits={total_commits} PRs={total_prs} Grade={grade} (Top {top_pct}%)")
     (out_dir / "live-langs.svg").write_text(render_langs_svg(lang_bytes, now_str), encoding="utf-8")
     (out_dir / "live-badges.svg").write_text(render_header_badges_svg(followers, total_stars, public_repos), encoding="utf-8")
 
@@ -363,7 +384,6 @@ def main() -> None:
         ),
         encoding="utf-8",
     )
-    print(f"Generated live SVGs: Stars={total_stars} Followers={followers} Commits={total_commits} PRs={merged_prs} Grade={grade} ({score_pct}%)")
 
 
 if __name__ == "__main__":
