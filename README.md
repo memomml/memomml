@@ -2,7 +2,7 @@
 
 <!-- Animated Cyber Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=110&lines=Hi+there%2C+I'm+memomml+%F0%9F%91%BE;Computer+Engineering+Student+%40+CDTI+%F0%9F%8E%93;Python+%E2%80%A2+Java+%E2%80%A2+TypeScript+%E2%80%A2+AI%2FML" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=110&lines=Hi+there%2C+I'm+memomml+%F0%9F%91%BE;Computer+Engineering+Student+%40+CDTI+%F0%9F%8E%93;Python+%E2%80%A2+Java+%E2%80%A2+TypeScript+%E2%80%A2+AI%2FML+%E2%80%A2+Algo+Trading" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -26,6 +26,7 @@ interests:
   - Backend & API Engineering (FastAPI, Spring, REST)
   - Web & Interactive UI (React, TypeScript, Modern CSS)
   - AI / Machine Learning & Data Science
+  - Algorithmic Trading, Quant & Market Analytics
   - Algorithms, Data Structures & System Design
 currently_learning: Distributed Systems, Cloud Native, & AI Agents
 ```
@@ -95,6 +96,7 @@ currently_learning: Distributed Systems, Cloud Native, & AI Agents
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
+| **[quant-trade-engine](https://github.com/memomml/quant-trade-engine)** | `Python` `Quant` `Algo Trading` | Technical indicators (SMA, EMA, RSI) & strategy backtester |
 | **[py-devtools-cli](https://github.com/memomml/py-devtools-cli)** | `Python` `CLI` `Pytest` | Developer productivity CLI toolkit (JSON/JWT/LOC/Hash utilities) |
 | **[neural-vision-lab](https://github.com/memomml/neural-vision-lab)** | `Python` `ML` `Data Science` | Modular ML evaluation, metrics & feature-engineering pipeline |
 | **[fastapi-task-hub](https://github.com/memomml/fastapi-task-hub)** | `Python` `FastAPI` `Pytest` | Task & Project Management backend with strict validation & CI |
