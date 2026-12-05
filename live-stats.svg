@@ -1,0 +1,79 @@
+<svg width="495" height="205" viewBox="0 0 495 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="stGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#00F5D4" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="stScan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7B2CBF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#7B2CBF"/>
+    </linearGradient>
+    <clipPath id="stCardClip">
+      <rect x="1" y="1" width="493" height="203" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#stCardClip)">
+    <rect x="1" y="1" width="493" height="203" rx="12" fill="#090D16"/>
+    <rect x="1" y="1" width="493" height="203" fill="url(#stGrid)"/>
+    <rect x="-180" y="1" width="180" height="2.5" fill="url(#stScan)">
+      <animate attributeName="x" values="-180;500" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="493" height="203" rx="12" stroke="#00F5D4" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <text x="24" y="34" fill="#00F5D4" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="800">Memo Fx's GitHub Telemetry</text>
+  <circle cx="468" cy="28" r="3.5" fill="#27C93F"/>
+  <circle cx="468" cy="28" r="3.5" stroke="#27C93F" fill="none">
+    <animate attributeName="r" values="3.5;10" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="425" y="32" fill="#8B949E" font-family="Consolas, monospace" font-size="10" font-weight="700">LIVE</text>
+
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#C9D1D9">
+    <text x="24" y="66">Total Stars Earned</text>
+    <rect x="180" y="57" width="80" height="6" rx="3" fill="#161B22"/>
+    <rect x="180" y="57" width="42" height="6" rx="3" fill="#00F5D4"/>
+    <text x="275" y="66" fill="#00F5D4" font-family="Consolas, monospace" font-weight="700">32</text>
+
+    <text x="24" y="92">Followers</text>
+    <rect x="180" y="83" width="80" height="6" rx="3" fill="#161B22"/>
+    <rect x="180" y="83" width="10" height="6" rx="3" fill="#9D4EDD"/>
+    <text x="275" y="92" fill="#D8B4FE" font-family="Consolas, monospace" font-weight="700">2</text>
+
+    <text x="24" y="118">Total Commits</text>
+    <rect x="180" y="109" width="80" height="6" rx="3" fill="#161B22"/>
+    <rect x="180" y="109" width="58" height="6" rx="3" fill="#00BBF9"/>
+    <text x="275" y="118" fill="#00BBF9" font-family="Consolas, monospace" font-weight="700">184</text>
+
+    <text x="24" y="144">Pull Requests</text>
+    <rect x="180" y="135" width="80" height="6" rx="3" fill="#161B22"/>
+    <rect x="180" y="135" width="56" height="6" rx="3" fill="#27C93F"/>
+    <text x="275" y="144" fill="#27C93F" font-family="Consolas, monospace" font-weight="700">42</text>
+
+    <text x="24" y="170">Public Repositories</text>
+    <rect x="180" y="161" width="80" height="6" rx="3" fill="#161B22"/>
+    <rect x="180" y="161" width="64" height="6" rx="3" fill="#FFD166"/>
+    <text x="275" y="170" fill="#FFD166" font-family="Consolas, monospace" font-weight="700">16</text>
+  </g>
+
+  <g transform="translate(405, 112)">
+    <circle cx="0" cy="0" r="50" stroke="#00F5D4" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 4" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="42" stroke="#161B22" stroke-width="8" fill="none"/>
+    <circle cx="0" cy="0" r="42" stroke="url(#ringGrad)" stroke-width="8" fill="none"
+            stroke-dasharray="263.89" stroke-dashoffset="158.86"
+            stroke-linecap="round" transform="rotate(-90)">
+      <animate attributeName="stroke-dashoffset" from="263.89" to="158.86" dur="1.4s" fill="freeze"/>
+    </circle>
+    <text x="0" y="9" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="26" font-weight="800">B</text>
+    <text x="0" y="64" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="10">TOP 60.2%</text>
+  </g>
+
+  <text x="24" y="194" fill="#484F58" font-family="Consolas, monospace" font-size="9.5">Standard Formula • Synced 2026-12-05 15:00 UTC • Issues: 12</text>
+</svg>

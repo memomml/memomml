@@ -1,0 +1,50 @@
+<svg width="720" height="42" viewBox="0 0 720 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hbGrad1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B2CBF"/>
+      <stop offset="100%" stop-color="#9D4EDD"/>
+    </linearGradient>
+    <linearGradient id="hbGrad2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#00BBF9"/>
+    </linearGradient>
+  </defs>
+
+  <g font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="700">
+    <!-- Pill 1: Followers -->
+    <rect x="4" y="5" width="166" height="32" rx="6" fill="#0D1117" stroke="#7B2CBF" stroke-opacity="0.7"/>
+    <circle cx="18" cy="21" r="3.5" fill="#9D4EDD">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="30" y="25" fill="#C9D1D9">FOLLOWERS</text>
+    <rect x="118" y="9" width="48" height="24" rx="4" fill="url(#hbGrad1)"/>
+    <text x="142" y="25" text-anchor="middle" fill="#FFFFFF">2</text>
+
+    <!-- Pill 2: Stars -->
+    <rect x="184" y="5" width="156" height="32" rx="6" fill="#0D1117" stroke="#00F5D4" stroke-opacity="0.7"/>
+    <circle cx="198" cy="21" r="3.5" fill="#00F5D4">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="210" y="25" fill="#C9D1D9">STARS</text>
+    <rect x="284" y="9" width="52" height="24" rx="4" fill="url(#hbGrad2)"/>
+    <text x="310" y="25" text-anchor="middle" fill="#071018">32</text>
+
+    <!-- Pill 3: Merged PRs -->
+    <rect x="354" y="5" width="172" height="32" rx="6" fill="#0D1117" stroke="#00BBF9" stroke-opacity="0.7"/>
+    <circle cx="368" cy="21" r="3.5" fill="#00BBF9">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="380" y="25" fill="#C9D1D9">TOTAL PRs</text>
+    <rect x="470" y="9" width="52" height="24" rx="4" fill="#00BBF9"/>
+    <text x="496" y="25" text-anchor="middle" fill="#071018">42</text>
+
+    <!-- Pill 4: Public Repos -->
+    <rect x="540" y="5" width="176" height="32" rx="6" fill="#0D1117" stroke="#27C93F" stroke-opacity="0.7"/>
+    <circle cx="554" cy="21" r="3.5" fill="#27C93F">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="566" y="25" fill="#C9D1D9">REPOSITORIES</text>
+    <rect x="660" y="9" width="52" height="24" rx="4" fill="#27C93F"/>
+    <text x="686" y="25" text-anchor="middle" fill="#071018">16</text>
+  </g>
+</svg>
