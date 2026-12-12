@@ -1,0 +1,16 @@
+<svg width="350" height="205" viewBox="0 0 350 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="lgGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#7B2CBF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="langClip"><rect x="24" y="54" width="302" height="12" rx="6"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="348" height="203" rx="12" fill="#090D16" stroke="#7B2CBF" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="1" y="1" width="348" height="203" rx="12" fill="url(#lgGrid)"/>
+  <text x="24" y="34" fill="#00F5D4" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="800">Codebase Languages</text>
+  <g clip-path="url(#langClip)">
+    <rect x="24.00" y="54" width="176.25" height="12" fill="#00F5D4"/><rect x="200.25" y="54" width="89.33" height="12" fill="#3B82F6"/><rect x="289.58" y="54" width="30.63" height="12" fill="#F59E0B"/><rect x="320.21" y="54" width="4.00" height="12" fill="#FACC15"/><rect x="324.21" y="54" width="1.79" height="12" fill="#06B6D4"/><rect x="326.00" y="54" width="0.00" height="12" fill="#F97316"/>
+  </g>
+  <circle cx="30" cy="92" r="5" fill="#00F5D4"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.0s" repeatCount="indefinite"/></circle><text x="42" y="96" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">MQL5 <tspan fill="#8B949E" font-weight="400">58.4%</tspan></text><circle cx="192" cy="92" r="5" fill="#3B82F6"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.3s" repeatCount="indefinite"/></circle><text x="204" y="96" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Python <tspan fill="#8B949E" font-weight="400">29.6%</tspan></text><circle cx="30" cy="122" r="5" fill="#F59E0B"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.6s" repeatCount="indefinite"/></circle><text x="42" y="126" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Java <tspan fill="#8B949E" font-weight="400">10.1%</tspan></text><circle cx="192" cy="122" r="5" fill="#FACC15"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.9s" repeatCount="indefinite"/></circle><text x="204" y="126" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">JavaScript <tspan fill="#8B949E" font-weight="400">0.6%</tspan></text><circle cx="30" cy="152" r="5" fill="#06B6D4"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" repeatCount="indefinite"/></circle><text x="42" y="156" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">CSS <tspan fill="#8B949E" font-weight="400">0.5%</tspan></text><circle cx="192" cy="152" r="5" fill="#F97316"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.5s" repeatCount="indefinite"/></circle><text x="204" y="156" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">HTML <tspan fill="#8B949E" font-weight="400">0.3%</tspan></text>
+  <text x="24" y="194" fill="#484F58" font-family="Consolas, monospace" font-size="9.5">Linguist MQL5 Enabled • 2026-12-12 10:41 UTC</text>
+</svg>
