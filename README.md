@@ -71,6 +71,7 @@
   <img src="https://img.shields.io/badge/GitHub-YOLO-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
   <img src="https://img.shields.io/badge/GitHub-Quickdraw-00BBF9?style=for-the-badge&logo=github&logoColor=0D1117" alt="Quickdraw" />
   <img src="https://img.shields.io/badge/XAUUSD_5Y-66.67%25_WR_%7C_3.60_PF_%7C_2.97%25_DD-27C93F?style=for-the-badge" alt="XAUUSD 5Y" />
+  <img src="https://img.shields.io/badge/BBTrendRunner_v3.60-+106.2%25_YR_%7C_SHARPE_6.63_%7C_19%25_DD-00E676?style=for-the-badge" alt="BBTrendRunner v3.60" />
   <img src="https://img.shields.io/badge/MQL5_QuantSMC_v4-2%2C626_LOC_OOP-FF4D6D?style=for-the-badge" alt="MQL5 OOP" />
 </div>
 
