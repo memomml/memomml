@@ -31,7 +31,7 @@
 
 <div align="center">
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img width="100%" src="https://memomml-live-svg.vercel.app/svg/flagship-scalper" alt="xauusd-scalping-ea" />
+    <img width="100%" src="https://memomml-live-svg.vercel.app/svg/flagship-scalper?v=5" alt="xauusd-scalping-ea" />
   </a>
   <br/><br/>
   <a href="https://github.com/memomml/quant-trade-engine">
@@ -113,7 +113,7 @@
     <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-quant" alt="quant-trade-engine" />
   </a>
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-scalper" alt="xauusd-scalping-ea" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-scalper?v=5" alt="xauusd-scalping-ea" />
   </a>
   <a href="https://github.com/memomml/tv-smc-structure-pro">
     <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-tv" alt="tv-smc-structure-pro" />
