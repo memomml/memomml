@@ -31,7 +31,7 @@
 
 <div align="center">
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img width="100%" src="https://memomml-live-svg.vercel.app/svg/flagship-scalper?v=6" alt="xauusd-scalping-ea" />
+    <img width="100%" src="https://memomml-live-svg.vercel.app/svg/flagship-scalper?v=7" alt="xauusd-scalping-ea" />
   </a>
   <br/><br/>
   <a href="https://github.com/memomml/quant-trade-engine">
@@ -72,13 +72,13 @@
   <img src="https://img.shields.io/badge/GitHub-Quickdraw-00BBF9?style=for-the-badge&logo=github&logoColor=0D1117" alt="Quickdraw" />
   <img src="https://img.shields.io/badge/XAUUSD_5Y-66.67%25_WR_%7C_3.60_PF_%7C_2.97%25_DD-27C93F?style=for-the-badge" alt="XAUUSD 5Y" />
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img src="https://img.shields.io/badge/GoldAlpha_v6.10-+11%2C093%25_10Y_%7C_3%2C240T_%7C_PF_2.07_%7C_71.6%25_WR-00F5D4?style=for-the-badge&logoColor=0D1117" alt="GoldAlphaTripleEA v6.10 10Y" />
+    <img src="https://img.shields.io/badge/GoldAlpha_v7.00-+13%2C779%25_10Y_%7C_10%2F10Y_%7C_PF_3.00_%7C_Sharpe_5.29-00F5D4?style=for-the-badge&logoColor=0D1117" alt="GoldAlphaTripleEA v7.00 10Y" />
   </a>
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img src="https://img.shields.io/badge/Prop_Firm_92M_Ticks-PF_2.79_%7C_79.0%25_WR_%7C_5.32%25_Eq_DD-27C93F?style=for-the-badge" alt="GoldAlphaTripleEA v6.10 Prop Firm 92M Real Ticks" />
+    <img src="https://img.shields.io/badge/Prop_Firm_92M_Ticks-PF_3.36_%7C_Sharpe_7.79_%7C_5.60%25_Eq_DD-27C93F?style=for-the-badge" alt="GoldAlphaTripleEA v7.00 Prop Firm 92M Real Ticks" />
   </a>
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img src="https://img.shields.io/badge/GoldAlpha_v6.00_Sniper-10%2F10_Years_%7C_PF_2.40_%7C_Sharpe_3.99-7B2CBF?style=for-the-badge" alt="GoldAlphaTripleEA v6.00 Sniper" />
+    <img src="https://img.shields.io/badge/Anti--Overfit_Verified-%C2%B118%25_Perturb_%7C_10K_MC_%7C_3%2C640T-7B2CBF?style=for-the-badge" alt="GoldAlphaTripleEA v7.00 Anti-Overfit" />
   </a>
   <a href="https://www.myfxbook.com/portfolio/goldalphatripleea-v500/12369436">
     <img src="https://img.shields.io/badge/Myfxbook_Live_Forward-Track_Record_%26_Privileges_VERIFIED_%E2%9C%85-00E676?style=for-the-badge" alt="Myfxbook Double-Verified Forward Test" />
@@ -122,7 +122,7 @@
     <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-quant" alt="quant-trade-engine" />
   </a>
   <a href="https://github.com/memomml/xauusd-scalping-ea">
-    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-scalper?v=6" alt="xauusd-scalping-ea" />
+    <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-scalper?v=7" alt="xauusd-scalping-ea" />
   </a>
   <a href="https://github.com/memomml/tv-smc-structure-pro">
     <img width="48%" src="https://memomml-live-svg.vercel.app/svg/pin-tv" alt="tv-smc-structure-pro" />
