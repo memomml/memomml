@@ -80,11 +80,40 @@
   <a href="https://github.com/memomml/xauusd-scalping-ea">
     <img src="https://img.shields.io/badge/Anti--Overfit_Verified-%C2%B118%25_Perturb_%7C_10K_MC_%7C_3%2C640T-7B2CBF?style=for-the-badge" alt="GoldAlphaTripleEA v7.00 Anti-Overfit" />
   </a>
+  <a href="https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldMartingaleSurvivorEA_v2.00.mq5">
+    <img src="https://img.shields.io/badge/MG_Survivor_v2.00-+%2410.42M_10Y_%7C_10%2F10Y_%7C_PF_2.12_%7C_28%2C156T-FF6B35?style=for-the-badge" alt="GoldMartingaleSurvivorEA v2.00 10Y" />
+  </a>
+  <a href="https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldMartingaleSurvivorEA_v2.00.mq5">
+    <img src="https://img.shields.io/badge/MG_v2.00_92M_Ticks-+595%25_to_+797%25_%7C_3%2C468–7%2C376T-F72585?style=for-the-badge" alt="GoldMartingaleSurvivorEA v2.00 2026 Real Ticks" />
+  </a>
+  <a href="https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldMartingaleSurvivorEA_v1.00.mq5">
+    <img src="https://img.shields.io/badge/MG_Survivor_v1.00-+%24358K_%2F_Turbo_%243.47M_%7C_PF_2.47_92M-FF9F1C?style=for-the-badge" alt="GoldMartingaleSurvivorEA v1.00" />
+  </a>
+  <a href="https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldAlphaTripleEA_v6.10.mq5">
+    <img src="https://img.shields.io/badge/GoldAlpha_v6.10-+11%2C093%25_10Y_%7C_PF_2.07_%7C_3%2C240T-00BBF9?style=for-the-badge" alt="GoldAlphaTripleEA v6.10" />
+  </a>
+  <a href="https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldAlphaTripleEA_v6.00.mq5">
+    <img src="https://img.shields.io/badge/GoldAlpha_v6.00_Sniper-+10%2C853%25_10Y_%7C_10%2F10Y_%7C_PF_3.35_92M-9B5DE5?style=for-the-badge" alt="GoldAlphaTripleEA v6.00" />
+  </a>
   <a href="https://www.myfxbook.com/portfolio/goldalphatripleea-v500/12369436">
     <img src="https://img.shields.io/badge/Myfxbook_Live_Forward-Track_Record_%26_Privileges_VERIFIED_%E2%9C%85-00E676?style=for-the-badge" alt="Myfxbook Double-Verified Forward Test" />
   </a>
   <img src="https://img.shields.io/badge/MQL5_QuantSMC_v4-2%2C626_LOC_OOP-FF4D6D?style=for-the-badge" alt="MQL5 OOP" />
 </div>
+
+---
+
+### `>_ xauusd_ea_suite_catalog`
+
+| EA Edition | Style | 10Y (`2017–2026`, `$3K`) | 2026 `92M` Real Ticks | Key Edge |
+| :--- | :---: | :---: | :---: | :--- |
+| **[`GoldAlphaTripleEA_v7.00`](https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldAlphaTripleEA_v7.00.mq5)** | 🥇 Flagship (No MG) | `+$413K` (`+13,779%`) · `PF 3.00` · `10/10Y` | `+133.9%` (`PF 2.39`) · Prop `+34.2%` (`PF 3.36`) | Hybrid E5 Pullback + Prop `<10% DD` |
+| **[`GoldMartingaleSurvivorEA_v2.00`](https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldMartingaleSurvivorEA_v2.00.mq5)** | 🔥 Always-On MG | **`+$10.42M`** (`+347,509%`) · `PF 2.12` · `10/10Y` | **`+594.7%`** (`3,468T`) / Ultra **`+796.8%`** (`7,376T`) | Dual-Bus `M5` Nonstop + Core Smart-Recovery |
+| **[`GoldMartingaleSurvivorEA_v1.00`](https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldMartingaleSurvivorEA_v1.00.mq5)** | 🛡️ Controlled MG | `+$358K` (`PF 2.41`) / Turbo **`+$3.47M`** · `10/10Y` | **`+255.6%`** (`PF 2.47`, `Bal DD 13.05%`) | Hard-SL Sequence Recovery (`M30/H1` Routing) |
+| **[`GoldAlphaTripleEA_v6.10`](https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldAlphaTripleEA_v6.10.mq5)** | 🥈 Pure Breakout | `+$332K` (`+11,093%`) · `PF 2.07` · `3,240T` | Prop `+29.4%` (`PF 2.79`, `Eq DD 5.32%`) | 6-Engine Multi-TF Breakout + 4-Leg Runner |
+| **[`GoldAlphaTripleEA_v6.00`](https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldAlphaTripleEA_v6.00.mq5)** | 🥉 H1 Sniper | `+$325K` (`+10,853%`) · `PF 2.40` · `10/10Y` | `+132.2%` (`PF 3.35`, `Sharpe 6.36`) | Pure H1 Low-Freq Squeeze + ORB + Donchian |
+| **[`GoldAlphaTripleEA_v5.00`](https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/GoldAlphaTripleEA_v5.00.mq5)** | 📡 Live Forward | Triple-Engine (`H1 Donchian` + `RSI7` + `M5 BB`) | `+281.4%` (`PF 1.44`, `752T`) | Myfxbook Double-Verified Live Track Record |
+| **[`ScalpingMomentumEA`](https://github.com/memomml/xauusd-scalping-ea/blob/main/mql5/ScalpingMomentumEA.mq5)** | 🏛️ SMC OOP | `2,626` LOC 7-Class Modular MQL5 OOP | BoS / CHoCH / Order Blocks / FVG / 3-Tier | Institutional Smart Money Concepts Engine |
 
 ---
 
