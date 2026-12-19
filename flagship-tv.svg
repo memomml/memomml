@@ -1,0 +1,161 @@
+<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid_tv" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00BBF9" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bg_tv" x1="0" y1="0" x2="860" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1322"/>
+      <stop offset="100%" stop-color="#090D18"/>
+    </linearGradient>
+    <linearGradient id="scan_tv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00BBF9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00BBF9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="area_tv" x1="0" y1="112" x2="0" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00BBF9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00BBF9" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="clip_tv">
+      <rect x="1" y="1" width="858" height="174" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Card Body & Cyber Grid -->
+  <g clip-path="url(#clip_tv)">
+    <rect x="1" y="1" width="858" height="174" rx="14" fill="url(#bg_tv)"/>
+    <rect x="1" y="1" width="858" height="174" fill="url(#grid_tv)"/>
+
+    <!-- Top Animated Laser Scanline -->
+    <rect x="-260" y="1" width="260" height="3" fill="url(#scan_tv)">
+      <animate attributeName="x" values="-260;880" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bottom Reverse Laser Scanline -->
+    <rect x="880" y="172" width="220" height="2" fill="url(#scan_tv)">
+      <animate attributeName="x" values="880;-240" dur="4.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Pulsing Left Neon Core Bar -->
+    <rect x="1" y="18" width="5" height="140" rx="2.5" fill="#00BBF9">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Outer Frame & Corner HUD Reticles -->
+  <rect x="1" y="1" width="858" height="174" rx="14" stroke="#00BBF9" stroke-opacity="0.38" stroke-width="1.3"/>
+  <path d="M 1 22 L 1 8 Q 1 1 8 1 L 24 1" stroke="#00BBF9" stroke-width="2.2" fill="none"/>
+  <path d="M 836 1 L 852 1 Q 859 1 859 8 L 859 22" stroke="#00BBF9" stroke-width="2.2" fill="none"/>
+  <path d="M 1 154 L 1 168 Q 1 175 8 175 L 24 175" stroke="#EC4899" stroke-width="2.2" fill="none"/>
+  <path d="M 836 175 L 852 175 Q 859 175 859 168 L 859 154" stroke="#EC4899" stroke-width="2.2" fill="none"/>
+
+  <!-- ZONE 1: LEFT TERMINAL HEADER & EQUITY SPARKLINE (x=24..430, strictly bounded!) -->
+  <!-- Custom Vector Quant Node Icon -->
+  <rect x="24" y="18" width="28" height="28" rx="7" fill="#131B2E" stroke="#00BBF9" stroke-opacity="0.7"/>
+  <path d="M 30 37 L 35 30 L 39 34 L 46 24" stroke="#00BBF9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46" cy="24" r="2.2" fill="#FFFFFF">
+    <animate attributeName="r" values="1.8;3.2;1.8" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Repo Title (short & crisp, never overlaps x=444!) -->
+  <text x="62" y="38" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="800">tv-smc-structure-pro</text>
+
+  <!-- Pulsing Radar LIVE Pill + Stars at x=335..428 -->
+  <rect x="336" y="20" width="92" height="22" rx="11" fill="#111827" stroke="#00BBF9" stroke-opacity="0.45"/>
+  <circle cx="350" cy="31" r="3" fill="#27C93F"/>
+  <circle cx="350" cy="31" r="3" stroke="#27C93F" fill="none">
+    <animate attributeName="r" values="3;8.5" dur="1.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="362" y="35" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10.5" font-weight="700">★ 2 LIVE</text>
+
+  <!-- Subtitle -->
+  <text x="24" y="62" fill="#9CA3AF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">TradingView SMC Multi-TF Matrix, CHoCH/BoS &amp; DZ/SZ</text>
+
+  <!-- 3 Cyber Tech Pills -->
+  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700">
+    <rect x="24" y="73" width="112" height="22" rx="5" fill="#111827" stroke="#00BBF9" stroke-opacity="0.55"/>
+    <text x="80" y="88" text-anchor="middle" fill="#00BBF9">PINE SCRIPT V5</text>
+
+    <rect x="144" y="73" width="116" height="22" rx="5" fill="#111827" stroke="#EC4899" stroke-opacity="0.65"/>
+    <text x="202" y="88" text-anchor="middle" fill="#E9D5FF">M15 - W1 HUD</text>
+
+    <rect x="268" y="73" width="160" height="22" rx="5" fill="#111827" stroke="#27C93F" stroke-opacity="0.55"/>
+    <text x="348" y="88" text-anchor="middle" fill="#86EFAC">SUPPLY / DEMAND</text>
+  </g>
+
+  <!-- Animated Mini Candlesticks + Self-Drawing Equity Curve Box (x=24..428, y=105..160) -->
+  <rect x="24" y="105" width="404" height="54" rx="8" fill="#0A0F1C" stroke="#1F2937"/>
+  <text x="34" y="120" fill="#6B7280" font-family="Consolas, monospace" font-size="9.5">EQUITY TELEMETRY WAVEFORM</text>
+
+  <!-- Mini Animated Candlesticks on Left -->
+  <g transform="translate(36, 126)">
+    <line x1="4" y1="2" x2="4" y2="24" stroke="#00F5D4" stroke-width="1.2"/>
+    <rect x="1.5" y="8" width="5" height="11" rx="1" fill="#00F5D4">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="14" y1="5" x2="14" y2="26" stroke="#FF4D6D" stroke-width="1.2"/>
+    <rect x="11.5" y="10" width="5" height="9" rx="1" fill="#FF4D6D"/>
+    <line x1="24" y1="1" x2="24" y2="22" stroke="#00F5D4" stroke-width="1.2"/>
+    <rect x="21.5" y="5" width="5" height="12" rx="1" fill="#00F5D4">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Equity Curve Path -->
+  <path d="M 82 149 L 116 143 L 154 146 L 192 135 L 230 137 L 268 126 L 306 129 L 344 119 L 380 121 L 414 113 L 414 156 L 82 156 Z" fill="url(#area_tv)"/>
+  <path d="M 82 149 L 116 143 L 154 146 L 192 135 L 230 137 L 268 126 L 306 129 L 344 119 L 380 121 L 414 113" fill="none" stroke="#00BBF9" stroke-width="2.3" stroke-linecap="round"
+        stroke-dasharray="360" stroke-dashoffset="360">
+    <animate attributeName="stroke-dashoffset" values="360;0;0" keyTimes="0;0.65;1" dur="4.2s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="414" cy="113" r="3.5" fill="#FFFFFF" stroke="#00BBF9" stroke-width="2">
+    <animate attributeName="r" values="2.5;5;2.5" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ZONE 2: TACTICAL DIVIDER WITH MOVING DATA PULSE (x=444) -->
+  <line x1="444" y1="18" x2="444" y2="158" stroke="#1F2937" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="444" cy="24" r="3" fill="#00BBF9">
+    <animate attributeName="cy" values="22;154;22" dur="3.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ZONE 3: 3 FUTURISTIC HUD METRIC PODS (x=460..838) -->
+  <!-- Pod 1 -->
+  <g transform="translate(460, 20)">
+    <rect x="0" y="0" width="118" height="136" rx="10" fill="#0E1525" stroke="#1E293B"/>
+    <rect x="24" y="0" width="70" height="3" rx="1.5" fill="#27C93F"/>
+    <text x="59" y="28" text-anchor="middle" fill="#9CA3AF" font-family="Consolas, monospace" font-size="10" font-weight="700">MTF MATRIX</text>
+    <text x="59" y="68" text-anchor="middle" fill="#27C93F" font-family="Consolas, monospace" font-size="22" font-weight="800">5 TFs</text>
+    <text x="59" y="92" text-anchor="middle" fill="#6B7280" font-family="Consolas, monospace" font-size="9.5">LIVE TABLE</text>
+    <rect x="12" y="112" width="94" height="6" rx="3" fill="#161F33"/>
+    <rect x="12" y="112" width="79" height="6" rx="3" fill="#27C93F">
+      <animate attributeName="width" from="0" to="79" dur="1.3s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Pod 2 -->
+  <g transform="translate(589, 20)">
+    <rect x="0" y="0" width="118" height="136" rx="10" fill="#0E1525" stroke="#1E293B"/>
+    <rect x="24" y="0" width="70" height="3" rx="1.5" fill="#00BBF9"/>
+    <text x="59" y="28" text-anchor="middle" fill="#9CA3AF" font-family="Consolas, monospace" font-size="10" font-weight="700">SCALING</text>
+    <text x="59" y="68" text-anchor="middle" fill="#00BBF9" font-family="Consolas, monospace" font-size="22" font-weight="800">3-TIER</text>
+    <text x="59" y="92" text-anchor="middle" fill="#6B7280" font-family="Consolas, monospace" font-size="9.5">1.2R/2.5R/4R</text>
+    <rect x="12" y="112" width="94" height="6" rx="3" fill="#161F33"/>
+    <rect x="12" y="112" width="77" height="6" rx="3" fill="#00BBF9">
+      <animate attributeName="width" from="0" to="77" dur="1.5s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Pod 3 -->
+  <g transform="translate(718, 20)">
+    <rect x="0" y="0" width="118" height="136" rx="10" fill="#0E1525" stroke="#1E293B"/>
+    <rect x="24" y="0" width="70" height="3" rx="1.5" fill="#FFD166"/>
+    <text x="59" y="28" text-anchor="middle" fill="#9CA3AF" font-family="Consolas, monospace" font-size="10" font-weight="700">STRUCTURE</text>
+    <text x="59" y="68" text-anchor="middle" fill="#FFD166" font-family="Consolas, monospace" font-size="22" font-weight="800">BOS+OB</text>
+    <text x="59" y="92" text-anchor="middle" fill="#6B7280" font-family="Consolas, monospace" font-size="9.5">AUTO ZONES</text>
+    <rect x="12" y="112" width="94" height="6" rx="3" fill="#161F33"/>
+    <rect x="12" y="112" width="82" height="6" rx="3" fill="#FFD166">
+      <animate attributeName="width" from="0" to="82" dur="1.7s" fill="freeze"/>
+    </rect>
+  </g>
+</svg>
